@@ -707,11 +707,11 @@
         {
             display: inline-flex;
             align-items: center;
-            gap: 7px;
-            padding: 8px 15px;
+            gap: 9px;
+            padding: 9px 18px;
             border-radius: 999px;
-            background: var(--glass-pill);
-            border: 1px solid rgba(255, 255, 255, 0.85);
+            background: rgba(255, 252, 253, 0.94);
+            border: 1.4px solid rgba(244, 174, 198, 0.72);
             box-shadow: var(--pill-shadow);
             backdrop-filter: blur(10px);
             -webkit-backdrop-filter: blur(10px);
@@ -719,18 +719,20 @@
 
         .heart-slot
         {
-            font-size: 1.02rem;
+            font-size: 1.42rem;
             line-height: 1;
-            color: rgba(240, 140, 168, 0.34);
+            color: rgba(232, 108, 146, 0.46);
+            -webkit-text-stroke: 0.65px rgba(214, 78, 122, 0.48);
             transition: transform 0.32s var(--ease-bounce), color 0.25s ease;
             user-select: none;
         }
 
         .heart-slot.filled
         {
-            color: #EB6E94;
-            transform: scale(1.12);
-            text-shadow: 0 2px 8px rgba(235, 110, 148, 0.36);
+            color: #E8467C;
+            -webkit-text-stroke: 0.5px rgba(190, 42, 92, 0.38);
+            transform: scale(1.16);
+            text-shadow: 0 2px 10px rgba(232, 70, 124, 0.48);
         }
 
         .meadow-scene
@@ -1666,21 +1668,25 @@
         {
             position: absolute;
             pointer-events: auto;
-            width: 44px;
-            height: 44px;
+            width: 62px;
+            height: 62px;
             border-radius: 50%;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.32rem;
-            color: #F06292;
-            background: radial-gradient(circle, rgba(255, 252, 246, 0.92) 0%, rgba(255, 214, 228, 0.62) 62%, rgba(255, 214, 228, 0) 100%);
-            border: 1.5px solid rgba(255, 255, 255, 0.85);
+            font-size: 2.15rem;
+            line-height: 1;
+            color: #E83E76;
+            text-shadow:
+                0 0 10px rgba(255, 255, 255, 0.95),
+                0 3px 12px rgba(232, 62, 118, 0.55);
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.96) 0%, rgba(255, 214, 230, 0.88) 58%, rgba(255, 194, 218, 0.28) 100%);
+            border: 2.2px solid rgba(255, 255, 255, 0.96);
             box-shadow:
-                0 0 18px rgba(248, 152, 184, 0.72),
-                0 0 32px rgba(255, 230, 174, 0.55);
+                0 6px 22px rgba(232, 62, 118, 0.48),
+                0 0 32px rgba(255, 224, 154, 0.72);
             transform: translate(-50%, -50%);
-            animation: forestHeartPulse 2.8s ease-in-out infinite;
+            animation: forestHeartPulse 2.6s ease-in-out infinite;
             transition: transform 0.32s var(--ease-bounce), opacity 0.35s ease;
         }
 
@@ -1688,8 +1694,8 @@
         {
             transform: translate(-50%, -50%) scale(1.22);
             box-shadow:
-                0 0 24px rgba(240, 98, 146, 0.92),
-                0 0 42px rgba(255, 234, 178, 0.8);
+                0 8px 28px rgba(232, 62, 118, 0.72),
+                0 0 44px rgba(255, 234, 178, 0.9);
         }
 
         .hidden-forest-heart.found
@@ -1735,21 +1741,26 @@
         {
             display: inline-flex;
             align-items: center;
-            gap: 7px;
-            padding: 10px 16px;
+            gap: 8px;
+            padding: 10px 18px;
             border-radius: 16px;
-            background: linear-gradient(180deg, rgba(255, 254, 251, 0.95) 0%, rgba(255, 245, 248, 0.9) 100%);
-            border: 1.3px solid rgba(240, 152, 178, 0.45);
-            box-shadow: 0 10px 24px rgba(124, 78, 92, 0.16);
+            background: linear-gradient(180deg, rgba(255, 254, 251, 0.96) 0%, rgba(255, 245, 248, 0.94) 100%);
+            border: 1.4px solid rgba(240, 152, 178, 0.62);
+            box-shadow: 0 10px 24px rgba(124, 78, 92, 0.18);
             backdrop-filter: blur(10px);
             -webkit-backdrop-filter: blur(10px);
         }
 
+        .forest-six-pill .heart-slot
+        {
+            font-size: 1.34rem;
+        }
+
         .forest-six-label
         {
-            font-size: 0.76rem;
+            font-size: 0.82rem;
             font-weight: 700;
-            color: var(--ink-muted);
+            color: var(--ink-cocoa);
             margin-right: 4px;
         }
 
@@ -2588,8 +2599,13 @@
 
             .hearts-pill
             {
-                padding: 6px 11px;
-                gap: 5px;
+                padding: 7px 13px;
+                gap: 7px;
+            }
+
+            .heart-slot
+            {
+                font-size: 1.22rem;
             }
 
             .audio-circle-btn
@@ -2764,11 +2780,23 @@
                 width: calc(100% - 20px);
             }
 
+            .hidden-forest-heart
+            {
+                width: 54px;
+                height: 54px;
+                font-size: 1.88rem;
+            }
+
             .forest-six-pill
             {
-                padding: 7px 12px;
-                gap: 5px;
-                border-radius: 13px;
+                padding: 8px 14px;
+                gap: 6px;
+                border-radius: 14px;
+            }
+
+            .forest-six-pill .heart-slot
+            {
+                font-size: 1.18rem;
             }
 
             .forest-mascot-corner
@@ -3696,6 +3724,650 @@
                 grid-template-columns: 1fr;
             }
         }
+
+        /* ===================================================================
+           POLISH: DREAMLAND REVEALED WISHES BOARD & INTERACTIVE GIFT UNWRAP
+           =================================================================== */
+        .balloons-wishes-board
+        {
+            position: absolute;
+            inset: 0;
+            z-index: 7;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .floating-sky-wish
+        {
+            position: absolute;
+            transform: translate(-50%, -50%);
+            max-width: min(84vw, 390px);
+            padding: 0;
+            margin: 0;
+            background: none;
+            border: none;
+            box-shadow: none;
+            pointer-events: none;
+            text-align: center;
+            font-family: var(--font-display);
+            font-style: italic;
+            font-size: clamp(1.22rem, 2.7vw, 1.72rem);
+            font-weight: 700;
+            line-height: 1.32;
+            letter-spacing: 0.015em;
+            color: #6b3b55;
+            text-shadow:
+                0 0 18px rgba(255, 252, 248, 0.98),
+                0 0 10px rgba(255, 246, 242, 0.96),
+                0 2px 6px rgba(255, 255, 255, 0.95),
+                0 1px 1px rgba(255, 255, 255, 0.98);
+            will-change: transform, opacity, filter;
+            animation: skyWishDriftFade 4.4s cubic-bezier(0.22, 0.85, 0.32, 1) forwards;
+        }
+
+        .floating-sky-wish.tone-0 { color: #67448c; }
+        .floating-sky-wish.tone-1 { color: #8c4c38; }
+        .floating-sky-wish.tone-2 { color: #8e395e; }
+        .floating-sky-wish.tone-3 { color: #2f6e5c; }
+        .floating-sky-wish.tone-4 { color: #7e5828; }
+
+        .floating-sky-wish-sparkle
+        {
+            display: block;
+            font-style: normal;
+            font-size: 0.95rem;
+            letter-spacing: 0.45em;
+            margin-bottom: 3px;
+            opacity: 0.88;
+            color: #df84a6;
+        }
+
+        @keyframes skyWishDriftFade
+        {
+            0%
+            {
+                opacity: 0;
+                filter: blur(5px);
+                transform: translate(-50%, -32%) scale(0.84);
+            }
+            14%
+            {
+                opacity: 1;
+                filter: blur(0px);
+                transform: translate(-50%, -52%) scale(1.03);
+            }
+            24%
+            {
+                opacity: 1;
+                filter: blur(0px);
+                transform: translate(-50%, -56%) scale(1);
+            }
+            72%
+            {
+                opacity: 1;
+                filter: blur(0px);
+                transform: translate(-50%, -74%) scale(1);
+            }
+            100%
+            {
+                opacity: 0;
+                filter: blur(7px);
+                transform: translate(-50%, -118%) scale(1.06);
+            }
+        }
+
+        @keyframes wishPopIn
+        {
+            0%
+            {
+                opacity: 0;
+                transform: translateY(14px) scale(0.86);
+            }
+            100%
+            {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .gift-unwrap-stage
+        {
+            position: relative;
+            border: none;
+            background: transparent;
+            padding: 4px;
+            margin: 0 auto 6px;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            outline: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .gift-unwrap-stage:focus-visible
+        {
+            outline: 2px solid #e87fa3;
+            border-radius: 20px;
+        }
+
+        .gift-unwrap-stage .gift-box-sprite
+        {
+            width: 136px;
+            height: 136px;
+            object-fit: contain;
+            transition: transform 0.32s cubic-bezier(0.22, 1.32, 0.36, 1), opacity 0.26s ease;
+            animation: giftBoxWiggle 2.2s ease-in-out infinite;
+            filter: drop-shadow(0 12px 22px rgba(206, 112, 146, 0.28));
+        }
+
+        .gift-unwrap-stage:hover .gift-box-sprite
+        {
+            transform: scale(1.07);
+        }
+
+        @keyframes giftBoxWiggle
+        {
+            0%, 100% { transform: rotate(0deg) scale(1); }
+            18% { transform: rotate(-5deg) scale(1.03); }
+            32% { transform: rotate(5deg) scale(1.04); }
+            46% { transform: rotate(-3deg) scale(1.02); }
+            60% { transform: rotate(0deg) scale(1); }
+        }
+
+        .gift-surprise-wrap
+        {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+
+        .gift-surprise-halo
+        {
+            position: absolute;
+            width: 196px;
+            height: 196px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 224, 236, 0.85) 0%, rgba(255, 240, 214, 0.45) 52%, rgba(255, 255, 255, 0) 74%);
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .gift-surprise-sprite
+        {
+            position: relative;
+            z-index: 1;
+            width: 198px;
+            height: 198px;
+            object-fit: contain;
+            filter: drop-shadow(0 12px 24px rgba(176, 102, 126, 0.24));
+            animation: giftSurprisePop 0.56s cubic-bezier(0.22, 1.38, 0.36, 1) both;
+        }
+
+        @keyframes giftSurprisePop
+        {
+            0%
+            {
+                opacity: 0;
+                transform: scale(0.35) translateY(24px) rotate(-6deg);
+            }
+            70%
+            {
+                opacity: 1;
+                transform: scale(1.06) translateY(-4px) rotate(2deg);
+            }
+            100%
+            {
+                opacity: 1;
+                transform: scale(1) translateY(0) rotate(0deg);
+            }
+        }
+
+        .gift-tap-hint-pill
+        {
+            margin-top: 6px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 5px 14px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, #fff2f6, #fff6e8);
+            border: 1.5px solid #f4bfd2;
+            color: #b84c73;
+            font-family: var(--font-ui);
+            font-size: 0.76rem;
+            font-weight: 700;
+            box-shadow: 0 4px 14px rgba(212, 118, 152, 0.16);
+        }
+
+        .gift-surprise-badge
+        {
+            display: none;
+            margin: 6px auto 10px;
+            padding: 6px 14px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, #fff0f5, #fff7e6);
+            border: 1.5px solid #f2bdd0;
+            color: #a64468;
+            font-family: var(--font-ui);
+            font-size: 0.78rem;
+            font-weight: 700;
+            line-height: 1.35;
+        }
+
+        .gift-coupon-card.unwrapped .gift-wrapped-view
+        {
+            display: none;
+        }
+
+        .gift-coupon-card.unwrapped .gift-surprise-wrap
+        {
+            display: flex;
+        }
+
+        .gift-coupon-card.unwrapped .gift-surprise-badge
+        {
+            display: inline-block;
+            animation: wishPopIn 0.42s ease both;
+        }
+
+        @media (max-width: 640px)
+        {
+            .balloons-sky-stage
+            {
+                top: 25% !important;
+                height: 44% !important;
+            }
+
+            .balloons-wishes-board
+            {
+                top: 23%;
+                width: 94%;
+                gap: 7px;
+                max-height: 42%;
+                overflow-y: auto;
+                padding: 4px 2px;
+            }
+
+            .revealed-wish-chip
+            {
+                max-width: 100%;
+                width: 100%;
+                font-size: 0.76rem;
+                padding: 8px 12px;
+            }
+
+            .gift-surprise-sprite
+            {
+                width: 168px;
+                height: 168px;
+            }
+        }
+
+        /* ===================================================================
+           ORNATE STORYBOOK FRAME & BORDER DECORATIONS (MODALS & CARDS)
+           =================================================================== */
+        .gift-coupon-card
+        {
+            background:
+                radial-gradient(circle at 50% 24%, rgba(255, 232, 200, 0.44) 0%, rgba(255, 232, 200, 0) 54%),
+                linear-gradient(180deg, #FFFDFB 0%, #FFF7FA 55%, #FFEFF4 100%);
+            border: 2px solid rgba(228, 184, 118, 0.78);
+            box-shadow:
+                0 30px 70px rgba(58, 30, 48, 0.36),
+                0 0 0 5px rgba(255, 249, 244, 0.9),
+                0 0 0 7px rgba(238, 170, 192, 0.54),
+                inset 0 0 28px rgba(248, 196, 212, 0.24);
+            padding: 40px 34px 30px;
+            overflow: visible;
+        }
+
+        .gift-coupon-card::before
+        {
+            content: "";
+            position: absolute;
+            inset: 10px;
+            border-radius: 20px;
+            border: 1.5px solid rgba(226, 184, 114, 0.78);
+            box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.68);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .gift-coupon-card::after
+        {
+            content: "";
+            position: absolute;
+            inset: 16px;
+            border-radius: 15px;
+            border: 1px dashed rgba(236, 152, 182, 0.62);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .gift-coupon-card > :not(.ornate-corner):not(.ornate-top-crest)
+        {
+            position: relative;
+            z-index: 2;
+        }
+
+        .gift-coupon-card .letter-close-btn
+        {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            z-index: 6;
+            background: linear-gradient(135deg, #FFF7FA, #FFE6EE);
+            border: 1.5px solid rgba(229, 184, 118, 0.68);
+            box-shadow: 0 4px 12px rgba(176, 84, 116, 0.16);
+        }
+
+        .ornate-corner
+        {
+            position: absolute !important;
+            width: 44px;
+            height: 44px;
+            display: block;
+            pointer-events: none;
+            z-index: 4;
+            opacity: 0.96;
+            filter: drop-shadow(0 2px 4px rgba(182, 128, 72, 0.18));
+        }
+
+        .ornate-corner svg
+        {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        .ornate-corner.tl
+        {
+            top: 12px;
+            left: 12px;
+        }
+
+        .ornate-corner.tr
+        {
+            top: 12px;
+            right: 12px;
+            transform: scaleX(-1);
+        }
+
+        .ornate-corner.bl
+        {
+            bottom: 12px;
+            left: 12px;
+            transform: scaleY(-1);
+        }
+
+        .ornate-corner.br
+        {
+            bottom: 12px;
+            right: 12px;
+            transform: scale(-1, -1);
+        }
+
+        .ornate-top-crest
+        {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 5;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 16px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, #FFF8EC 0%, #FFE8F0 100%);
+            border: 1.5px solid rgba(228, 184, 112, 0.88);
+            box-shadow: 0 6px 16px rgba(168, 92, 120, 0.2);
+            font-family: var(--font-ui);
+            font-size: 0.66rem;
+            font-weight: 800;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: #9e5d6e;
+            white-space: nowrap;
+            pointer-events: none;
+        }
+
+        .ornate-divider
+        {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin: 10px auto 12px;
+            width: 78%;
+            color: #d6a45c;
+            font-size: 0.78rem;
+            letter-spacing: 0.16em;
+            user-select: none;
+        }
+
+        .ornate-divider::before,
+        .ornate-divider::after
+        {
+            content: "";
+            flex: 1;
+            height: 1.5px;
+            background: linear-gradient(90deg, rgba(228, 184, 112, 0), rgba(228, 184, 112, 0.8), rgba(238, 152, 182, 0.7));
+            border-radius: 2px;
+        }
+
+        .ornate-divider::after
+        {
+            background: linear-gradient(90deg, rgba(238, 152, 182, 0.7), rgba(228, 184, 112, 0.8), rgba(228, 184, 112, 0));
+        }
+
+        .gift-coupon-footer-stamp
+        {
+            margin: 12px 0 0;
+            font-family: var(--font-ui);
+            font-size: 0.66rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: rgba(154, 102, 114, 0.82);
+        }
+
+        .gift-wrapped-view
+        {
+            position: relative;
+        }
+
+        .gift-wrapped-view::before
+        {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 158px;
+            height: 158px;
+            transform: translate(-50%, -56%);
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 224, 168, 0.45) 0%, rgba(255, 194, 216, 0.24) 48%, rgba(255, 255, 255, 0) 74%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .gift-coupon-card .cta-pill
+        {
+            border: 1.5px solid rgba(255, 236, 198, 0.94);
+            box-shadow:
+                0 10px 24px rgba(224, 108, 146, 0.34),
+                inset 0 1px 0 rgba(255, 255, 255, 0.54);
+        }
+
+        /* Ornate Stationery Frame for Cottage Love Letter Modal */
+        .letter-parchment-card
+        {
+            background:
+                radial-gradient(circle at 12% 10%, rgba(255, 226, 236, 0.34) 0%, rgba(255, 226, 236, 0) 42%),
+                linear-gradient(180deg, #FFFDF9 0%, #FDF5EA 100%);
+            border: 2px solid rgba(229, 184, 118, 0.72);
+            box-shadow:
+                0 28px 66px rgba(64, 38, 46, 0.34),
+                0 0 0 5px rgba(255, 250, 245, 0.88),
+                0 0 0 7px rgba(238, 174, 192, 0.46);
+            padding: 36px 34px 30px;
+        }
+
+        .letter-parchment-card::before
+        {
+            content: "";
+            position: absolute;
+            inset: 10px;
+            border-radius: 18px;
+            border: 1.5px solid rgba(226, 182, 114, 0.68);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .letter-parchment-card::after
+        {
+            content: "";
+            position: absolute;
+            inset: 15px;
+            border-radius: 14px;
+            border: 1px dashed rgba(234, 160, 184, 0.48);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .letter-parchment-card > :not(.ornate-corner)
+        {
+            position: relative;
+            z-index: 2;
+        }
+
+        .letter-parchment-card .letter-close-btn
+        {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            z-index: 6;
+            border: 1.5px solid rgba(229, 184, 118, 0.66);
+        }
+
+        .letter-ps-box
+        {
+            border: 1.5px dashed rgba(228, 172, 128, 0.76);
+            box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.58);
+        }
+
+        /* Ornate Gallery Frame for Memory Garden Lightbox & Polaroids */
+        .lightbox-card
+        {
+            border: 2px solid rgba(229, 184, 118, 0.74);
+            box-shadow:
+                0 28px 66px rgba(56, 34, 48, 0.36),
+                0 0 0 5px rgba(255, 250, 246, 0.88),
+                0 0 0 7px rgba(238, 174, 192, 0.48);
+            padding: 34px 30px 26px;
+        }
+
+        .lightbox-card::before
+        {
+            content: "";
+            position: absolute;
+            inset: 10px;
+            border-radius: 18px;
+            border: 1.5px solid rgba(226, 182, 114, 0.66);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .lightbox-card > :not(.ornate-corner)
+        {
+            position: relative;
+            z-index: 2;
+        }
+
+        .lightbox-card .letter-close-btn
+        {
+            position: absolute;
+            top: 18px;
+            right: 18px;
+            z-index: 6;
+            border: 1.5px solid rgba(229, 184, 118, 0.66);
+        }
+
+        .lightbox-photo-wrap
+        {
+            border: 3px solid #FFFDF9;
+            box-shadow:
+                0 0 0 1.5px rgba(226, 182, 114, 0.62),
+                0 10px 24px rgba(84, 48, 62, 0.16);
+        }
+
+        .polaroid-card
+        {
+            border: 1.5px solid rgba(234, 196, 148, 0.72);
+            box-shadow:
+                0 16px 34px rgba(72, 42, 54, 0.22),
+                inset 0 0 0 4px rgba(255, 249, 243, 0.92),
+                inset 0 0 0 5px rgba(232, 188, 134, 0.36);
+        }
+
+        /* Ornate Storybook Accents for Dreamland, Finale & Customizer Cards */
+        .balloons-wishes-board
+        {
+            border: 1.5px solid rgba(229, 184, 118, 0.72);
+            box-shadow:
+                0 10px 28px rgba(88, 56, 78, 0.16),
+                inset 0 0 0 3px rgba(255, 255, 255, 0.74);
+        }
+
+        .finale-hearts-badge
+        {
+            box-shadow:
+                0 8px 24px rgba(42, 28, 72, 0.24),
+                inset 0 0 0 2px rgba(255, 255, 255, 0.64);
+        }
+
+        .builder-card
+        {
+            border: 1.5px solid rgba(232, 188, 134, 0.66);
+            box-shadow:
+                0 12px 28px rgba(102, 62, 74, 0.08),
+                inset 0 0 0 4px rgba(255, 250, 245, 0.85),
+                inset 0 0 0 5px rgba(238, 182, 198, 0.32);
+        }
+
+        .builder-coupon-preview
+        {
+            border: 1.5px dashed rgba(226, 182, 114, 0.78);
+            box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.68);
+        }
+
+        @media (max-width: 640px)
+        {
+            .gift-coupon-card
+            {
+                padding: 36px 24px 26px;
+            }
+
+            .letter-parchment-card
+            {
+                padding: 32px 22px 24px;
+            }
+
+            .lightbox-card
+            {
+                padding: 30px 20px 22px;
+            }
+
+            .ornate-corner
+            {
+                width: 34px;
+                height: 34px;
+            }
+        }
     </style>
 </head>
 <body>
@@ -3894,7 +4566,7 @@
                         type="button"
                         class="portal-card"
                         data-portal="forest"
-                        data-hint="Six hidden hearts and a sweet surprise coupon await in the Enchanted Forest!"
+                        data-hint="Six glowing hearts and a sweet secret gift await in the Enchanted Forest!"
                     >
                         <span class="portal-circle">
                             <svg class="portal-svg-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
@@ -4266,6 +4938,8 @@
                 </button>
             </div>
 
+            <div class="balloons-wishes-board" id="balloonsWishesBoard" aria-live="polite" aria-label="Revealed 2027 wishes"></div>
+
             <div class="cloudy-corner">
                 <div class="cloudy-speech-pill" id="cloudySpeechPill">
                     Hi! I'm Cloudy ☁️ Tap the pastel balloons floating above to pop your 2027 wishes!
@@ -4508,7 +5182,7 @@
 
             <div class="builder-container">
                 <p class="builder-intro">
-                    Personalize every chapter of <strong>The Unwritten 2027</strong>—names, love letters, polaroid photos, gift coupon, and balloon wishes update live across the entire storybook.
+                    Personalize every chapter of <strong>The Unwritten 2027</strong>—names, love letters, polaroid photos, secret gift surprise, and balloon wishes update live across the entire storybook.
                 </p>
 
                 <div class="builder-grid">
@@ -4673,17 +5347,17 @@
                     <!-- Card 4: Enchanted Forest Gift Coupon -->
                     <article class="builder-card">
                         <div class="builder-card-head">
-                            <h2 class="builder-card-title">🎁 Enchanted Forest Coupon</h2>
+                            <h2 class="builder-card-title">🎁 Enchanted Forest Surprise</h2>
                             <span class="builder-card-badge">6-Heart Reward</span>
                         </div>
 
                         <div class="builder-field">
-                            <label class="builder-label" for="bldCouponQuote">Secret Gift Coupon Promise</label>
+                            <label class="builder-label" for="bldCouponQuote">Secret Gift Surprise Note</label>
                             <textarea class="builder-textarea" id="bldCouponQuote" rows="3"></textarea>
                         </div>
 
                         <div class="builder-coupon-preview" id="bldCouponPreview">
-                            "A coupon for one perfect, lazy Sunday together. Valid forever."
+                            "A special surprise just for you: one perfect, lazy Sunday together — promised forever ♡"
                         </div>
                     </article>
 
@@ -4752,9 +5426,14 @@
          =================================================================== -->
     <div class="letter-modal-backdrop" id="cottageLetterModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="letterModalSalutation">
         <div class="letter-parchment-card">
+            <span class="ornate-corner tl" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M5 42 C5 22, 12 10, 42 5" stroke="#DFB164" stroke-width="1.8" stroke-linecap="round"/><path d="M9 36 C9 21, 16 13, 34 9" stroke="#F0A3BD" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2.5 3"/><circle cx="14" cy="14" r="3.4" fill="#F9C6D7" stroke="#DFB164" stroke-width="1.1"/><circle cx="14" cy="14" r="1.2" fill="#FFF7E2"/><path d="M23 9 L24.2 11.8 L27 13 L24.2 14.2 L23 17 L21.8 14.2 L19 13 L21.8 11.8 Z" fill="#E8BF72"/><circle cx="9" cy="24" r="1.8" fill="#F4AFC6"/></svg></span>
+            <span class="ornate-corner tr" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M5 42 C5 22, 12 10, 42 5" stroke="#DFB164" stroke-width="1.8" stroke-linecap="round"/><path d="M9 36 C9 21, 16 13, 34 9" stroke="#F0A3BD" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2.5 3"/><circle cx="14" cy="14" r="3.4" fill="#F9C6D7" stroke="#DFB164" stroke-width="1.1"/><circle cx="14" cy="14" r="1.2" fill="#FFF7E2"/><path d="M23 9 L24.2 11.8 L27 13 L24.2 14.2 L23 17 L21.8 14.2 L19 13 L21.8 11.8 Z" fill="#E8BF72"/><circle cx="9" cy="24" r="1.8" fill="#F4AFC6"/></svg></span>
+            <span class="ornate-corner bl" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M5 42 C5 22, 12 10, 42 5" stroke="#DFB164" stroke-width="1.8" stroke-linecap="round"/><path d="M9 36 C9 21, 16 13, 34 9" stroke="#F0A3BD" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2.5 3"/><circle cx="14" cy="14" r="3.4" fill="#F9C6D7" stroke="#DFB164" stroke-width="1.1"/><circle cx="14" cy="14" r="1.2" fill="#FFF7E2"/><path d="M23 9 L24.2 11.8 L27 13 L24.2 14.2 L23 17 L21.8 14.2 L19 13 L21.8 11.8 Z" fill="#E8BF72"/><circle cx="9" cy="24" r="1.8" fill="#F4AFC6"/></svg></span>
+            <span class="ornate-corner br" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M5 42 C5 22, 12 10, 42 5" stroke="#DFB164" stroke-width="1.8" stroke-linecap="round"/><path d="M9 36 C9 21, 16 13, 34 9" stroke="#F0A3BD" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2.5 3"/><circle cx="14" cy="14" r="3.4" fill="#F9C6D7" stroke="#DFB164" stroke-width="1.1"/><circle cx="14" cy="14" r="1.2" fill="#FFF7E2"/><path d="M23 9 L24.2 11.8 L27 13 L24.2 14.2 L23 17 L21.8 14.2 L19 13 L21.8 11.8 Z" fill="#E8BF72"/><circle cx="9" cy="24" r="1.8" fill="#F4AFC6"/></svg></span>
             <button type="button" class="letter-close-btn" id="closeLetterModalBtn" aria-label="Close letter">×</button>
             <div class="letter-env-badge pink" id="letterModalBadge">💌 Open me first</div>
             <h3 class="letter-salutation" id="letterModalSalutation">Dear Priya,</h3>
+            <div class="ornate-divider" style="width: 54%; margin: 6px 0 12px;" aria-hidden="true"><span>✦</span></div>
             <p class="letter-body-text" id="letterModalBody"></p>
             <p class="letter-signoff" id="letterModalSignoff">Always yours ♡</p>
             <div class="letter-ps-box" id="letterModalPs"></div>
@@ -4776,21 +5455,49 @@
          =================================================================== -->
     <div class="gift-modal-backdrop" id="forestGiftModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="giftCouponQuoteText">
         <canvas id="giftConfettiCanvas" class="gift-confetti-canvas" aria-hidden="true"></canvas>
-        <div class="gift-coupon-card">
+        <div class="gift-coupon-card" id="giftCouponCard">
+            <span class="ornate-top-crest" aria-hidden="true">✦ Magical Keepsake ✦</span>
+            <span class="ornate-corner tl" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M5 42 C5 22, 12 10, 42 5" stroke="#DFB164" stroke-width="1.8" stroke-linecap="round"/><path d="M9 36 C9 21, 16 13, 34 9" stroke="#F0A3BD" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2.5 3"/><circle cx="14" cy="14" r="3.4" fill="#F9C6D7" stroke="#DFB164" stroke-width="1.1"/><circle cx="14" cy="14" r="1.2" fill="#FFF7E2"/><path d="M23 9 L24.2 11.8 L27 13 L24.2 14.2 L23 17 L21.8 14.2 L19 13 L21.8 11.8 Z" fill="#E8BF72"/><circle cx="9" cy="24" r="1.8" fill="#F4AFC6"/></svg></span>
+            <span class="ornate-corner tr" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M5 42 C5 22, 12 10, 42 5" stroke="#DFB164" stroke-width="1.8" stroke-linecap="round"/><path d="M9 36 C9 21, 16 13, 34 9" stroke="#F0A3BD" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2.5 3"/><circle cx="14" cy="14" r="3.4" fill="#F9C6D7" stroke="#DFB164" stroke-width="1.1"/><circle cx="14" cy="14" r="1.2" fill="#FFF7E2"/><path d="M23 9 L24.2 11.8 L27 13 L24.2 14.2 L23 17 L21.8 14.2 L19 13 L21.8 11.8 Z" fill="#E8BF72"/><circle cx="9" cy="24" r="1.8" fill="#F4AFC6"/></svg></span>
+            <span class="ornate-corner bl" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M5 42 C5 22, 12 10, 42 5" stroke="#DFB164" stroke-width="1.8" stroke-linecap="round"/><path d="M9 36 C9 21, 16 13, 34 9" stroke="#F0A3BD" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2.5 3"/><circle cx="14" cy="14" r="3.4" fill="#F9C6D7" stroke="#DFB164" stroke-width="1.1"/><circle cx="14" cy="14" r="1.2" fill="#FFF7E2"/><path d="M23 9 L24.2 11.8 L27 13 L24.2 14.2 L23 17 L21.8 14.2 L19 13 L21.8 11.8 Z" fill="#E8BF72"/><circle cx="9" cy="24" r="1.8" fill="#F4AFC6"/></svg></span>
+            <span class="ornate-corner br" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M5 42 C5 22, 12 10, 42 5" stroke="#DFB164" stroke-width="1.8" stroke-linecap="round"/><path d="M9 36 C9 21, 16 13, 34 9" stroke="#F0A3BD" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2.5 3"/><circle cx="14" cy="14" r="3.4" fill="#F9C6D7" stroke="#DFB164" stroke-width="1.1"/><circle cx="14" cy="14" r="1.2" fill="#FFF7E2"/><path d="M23 9 L24.2 11.8 L27 13 L24.2 14.2 L23 17 L21.8 14.2 L19 13 L21.8 11.8 Z" fill="#E8BF72"/><circle cx="9" cy="24" r="1.8" fill="#F4AFC6"/></svg></span>
             <button type="button" class="letter-close-btn" id="closeGiftModalBtn" aria-label="Close gift modal">×</button>
-            <img
-                class="gift-box-sprite"
-                src="assets/sprite_giftbox.png"
-                alt="Red and pink ribbon gift box"
+            <button
+                type="button"
+                class="gift-unwrap-stage"
+                id="giftUnwrapStageBtn"
+                aria-label="Tap the gift box to unwrap your cute surprise"
             >
+                <span class="gift-wrapped-view">
+                    <img
+                        class="gift-box-sprite"
+                        src="assets/sprite_giftbox.png"
+                        alt="Pink ribbon gift box waiting to be unwrapped"
+                    >
+                    <span class="gift-tap-hint-pill">Tap the gift box to unwrap! 🎁</span>
+                </span>
+                <span class="gift-surprise-wrap">
+                    <span class="gift-surprise-halo" aria-hidden="true"></span>
+                    <img
+                        class="gift-surprise-sprite"
+                        src="assets/sprite_gift_surprise_v2.png"
+                        alt="Adorable plush teddy bear hugging a pastel pink and cream rose bouquet"
+                    >
+                </span>
+            </button>
             <p class="gift-kicker">✦ All 6 Forest Hearts Found ✦</p>
+            <div class="ornate-divider" aria-hidden="true"><span>♡</span></div>
+            <div class="gift-surprise-badge" id="giftSurpriseBadge">
+                🧸 A Plush Teddy Bear & Pastel Rose Bouquet — Just For You! ♡
+            </div>
             <p class="gift-coupon-quote" id="giftCouponQuoteText">
-                “A coupon for one perfect, lazy Sunday together. Valid forever.”
+                “A special surprise just for you: one perfect, lazy Sunday together — promised forever ♡”
             </p>
             <button type="button" class="cta-pill" id="claimGiftCouponBtn">
-                <span>Claim This Coupon</span>
+                <span>Keep This Surprise</span>
                 <span>♡</span>
             </button>
+            <p class="gift-coupon-footer-stamp">✦ Keepsake Coupon • Valid Forever ✦</p>
         </div>
     </div>
 
@@ -4799,12 +5506,17 @@
          =================================================================== -->
     <div class="lightbox-backdrop" id="memoryLightboxModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
         <div class="lightbox-card">
+            <span class="ornate-corner tl" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M5 42 C5 22, 12 10, 42 5" stroke="#DFB164" stroke-width="1.8" stroke-linecap="round"/><path d="M9 36 C9 21, 16 13, 34 9" stroke="#F0A3BD" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2.5 3"/><circle cx="14" cy="14" r="3.4" fill="#F9C6D7" stroke="#DFB164" stroke-width="1.1"/><circle cx="14" cy="14" r="1.2" fill="#FFF7E2"/><path d="M23 9 L24.2 11.8 L27 13 L24.2 14.2 L23 17 L21.8 14.2 L19 13 L21.8 11.8 Z" fill="#E8BF72"/><circle cx="9" cy="24" r="1.8" fill="#F4AFC6"/></svg></span>
+            <span class="ornate-corner tr" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M5 42 C5 22, 12 10, 42 5" stroke="#DFB164" stroke-width="1.8" stroke-linecap="round"/><path d="M9 36 C9 21, 16 13, 34 9" stroke="#F0A3BD" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2.5 3"/><circle cx="14" cy="14" r="3.4" fill="#F9C6D7" stroke="#DFB164" stroke-width="1.1"/><circle cx="14" cy="14" r="1.2" fill="#FFF7E2"/><path d="M23 9 L24.2 11.8 L27 13 L24.2 14.2 L23 17 L21.8 14.2 L19 13 L21.8 11.8 Z" fill="#E8BF72"/><circle cx="9" cy="24" r="1.8" fill="#F4AFC6"/></svg></span>
+            <span class="ornate-corner bl" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M5 42 C5 22, 12 10, 42 5" stroke="#DFB164" stroke-width="1.8" stroke-linecap="round"/><path d="M9 36 C9 21, 16 13, 34 9" stroke="#F0A3BD" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2.5 3"/><circle cx="14" cy="14" r="3.4" fill="#F9C6D7" stroke="#DFB164" stroke-width="1.1"/><circle cx="14" cy="14" r="1.2" fill="#FFF7E2"/><path d="M23 9 L24.2 11.8 L27 13 L24.2 14.2 L23 17 L21.8 14.2 L19 13 L21.8 11.8 Z" fill="#E8BF72"/><circle cx="9" cy="24" r="1.8" fill="#F4AFC6"/></svg></span>
+            <span class="ornate-corner br" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M5 42 C5 22, 12 10, 42 5" stroke="#DFB164" stroke-width="1.8" stroke-linecap="round"/><path d="M9 36 C9 21, 16 13, 34 9" stroke="#F0A3BD" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2.5 3"/><circle cx="14" cy="14" r="3.4" fill="#F9C6D7" stroke="#DFB164" stroke-width="1.1"/><circle cx="14" cy="14" r="1.2" fill="#FFF7E2"/><path d="M23 9 L24.2 11.8 L27 13 L24.2 14.2 L23 17 L21.8 14.2 L19 13 L21.8 11.8 Z" fill="#E8BF72"/><circle cx="9" cy="24" r="1.8" fill="#F4AFC6"/></svg></span>
             <button type="button" class="letter-close-btn" id="closeLightboxBtn" aria-label="Close memory viewer">×</button>
             <div class="lightbox-photo-wrap">
                 <img class="lightbox-photo-img" id="lightboxPhotoImg" src="assets/mem_coffee_v2.jpg" alt="Memory snapshot">
             </div>
             <h3 class="lightbox-title" id="lightboxTitle">Sunday Coffee</h3>
             <p class="lightbox-date" id="lightboxDate">Spring Morning</p>
+            <div class="ornate-divider" style="width: 62%; margin: 8px auto 10px;" aria-hidden="true"><span>♡</span></div>
             <p class="lightbox-story" id="lightboxStory"></p>
             <div class="lightbox-controls">
                 <div class="lightbox-nav-pair">
@@ -4880,7 +5592,7 @@
                 },
                 forestHeartsFound: [false, false, false, false, false, false],
                 couponClaimed: false,
-                couponQuote: "A coupon for one perfect, lazy Sunday together. Valid forever.",
+                couponQuote: "A special surprise just for you: one perfect, lazy Sunday together — promised forever ♡",
                 balloonWishes:
                 [
                     "Wish #1: Soft sunlit mornings and unhurried coffee together in 2027 ♡",
@@ -6291,15 +7003,40 @@
                 {
                     const claimed = Boolean(StoryStateStore.data.couponClaimed);
                     claimBtn.innerHTML = claimed
-                        ? "<span>Coupon Claimed</span><span>♥</span>"
-                        : "<span>Claim This Coupon</span><span>♡</span>";
+                        ? "<span>Surprise Kept</span><span>♥</span>"
+                        : "<span>Keep This Surprise</span><span>♡</span>";
+                }
+            }
+
+            function unwrapForestGift()
+            {
+                const card = document.getElementById("giftCouponCard");
+                if (!card)
+                {
+                    return;
+                }
+                const wasUnwrapped = card.classList.contains("unwrapped");
+                card.classList.add("unwrapped");
+                GiftConfettiEngine.burstRadial();
+                StoryAudio.playHeartCollect();
+                if (!wasUnwrapped && typeof StoryAudio.playFireworkSpark === "function")
+                {
+                    setTimeout(function ()
+                    {
+                        StoryAudio.playFireworkSpark();
+                    }, 160);
                 }
             }
 
             function openForestGiftModal()
             {
                 const modal = document.getElementById("forestGiftModal");
+                const card = document.getElementById("giftCouponCard");
                 const quoteEl = document.getElementById("giftCouponQuoteText");
+                if (card)
+                {
+                    card.classList.remove("unwrapped");
+                }
                 if (quoteEl && StoryStateStore.data.couponQuote)
                 {
                     quoteEl.textContent = "“" + StoryStateStore.data.couponQuote + "”";
@@ -6458,6 +7195,47 @@
                     });
                 }
             };
+
+            let lastPoppedBalloonIdx = -1;
+
+            function spawnFloatingSkyWish(wishText, toneIdx, originX, originY)
+            {
+                const board = document.getElementById("balloonsWishesBoard");
+                if (!board)
+                {
+                    return;
+                }
+                const wishIcons = ["✦ ♡ ✦", "✧ ✦ ✧", "♡ ✦ ♡", "✦ ✧ ✦", "♥ ✦ ♥"];
+                const el = document.createElement("div");
+                el.className = "floating-sky-wish tone-" + (toneIdx % 5);
+
+                const safeX = Math.max(window.innerWidth * 0.24, Math.min(window.innerWidth * 0.76, originX));
+                const safeY = Math.max(window.innerHeight * 0.24, Math.min(window.innerHeight * 0.54, originY));
+                el.style.left = safeX.toFixed(1) + "px";
+                el.style.top = safeY.toFixed(1) + "px";
+
+                const spark = document.createElement("span");
+                spark.className = "floating-sky-wish-sparkle";
+                spark.setAttribute("aria-hidden", "true");
+                spark.textContent = wishIcons[toneIdx % wishIcons.length] || "✦ ♡ ✦";
+
+                const textNode = document.createElement("span");
+                textNode.textContent = wishText || "A sweet 2027 wish released into the sky ✦";
+
+                el.appendChild(spark);
+                el.appendChild(textNode);
+                board.appendChild(el);
+
+                const cleanup = function ()
+                {
+                    if (el.parentNode)
+                    {
+                        el.parentNode.removeChild(el);
+                    }
+                };
+                el.addEventListener("animationend", cleanup, { once: true });
+                setTimeout(cleanup, 4800);
+            }
 
             function syncBalloonsUI()
             {
@@ -8238,21 +9016,29 @@
                     });
                 }
 
+                const giftUnwrapStageBtn = document.getElementById("giftUnwrapStageBtn");
+                if (giftUnwrapStageBtn)
+                {
+                    giftUnwrapStageBtn.addEventListener("click", function ()
+                    {
+                        unwrapForestGift();
+                    });
+                }
+
                 const claimCouponBtn = document.getElementById("claimGiftCouponBtn");
                 if (claimCouponBtn)
                 {
                     claimCouponBtn.addEventListener("click", function ()
                     {
+                        unwrapForestGift();
                         StoryStateStore.data.couponClaimed = true;
                         StoryStateStore.data.chapterHearts.forest = true;
                         StoryStateStore.save();
                         syncMeadowHeartsHUD();
                         syncForestUI();
-                        GiftConfettiEngine.burstRadial();
-                        StoryAudio.playHeartCollect();
                         if (forestSpeechEl)
                         {
-                            forestSpeechEl.textContent = "Coupon claimed & Forest Heart collected ♥ Valid forever!";
+                            forestSpeechEl.textContent = "Teddy, bouquet & Forest Heart kept ♥ Yours forever!";
                         }
                     });
                 }
@@ -8263,7 +9049,7 @@
                 [
                     "Six glowing hearts are tucked around the picnic baskets & mushrooms! Tap each one ♡",
                     "Look closely near the blossom branches and the pink spotted mushrooms 🌸",
-                    "Once all 6 hearts glow pink, a forever Sunday coupon unlocks just for you 🎁"
+                    "Once all 6 hearts glow pink, a sweet secret gift unlocks just for you 🎁"
                 ];
                 let mascotLineIdx = 1;
                 if (forestMascotRig)
@@ -8447,15 +9233,23 @@
                         }
 
                         const rect = bBtn.getBoundingClientRect();
-                        BalloonsSkyEngine.spawnPopBurst(rect.left + rect.width * 0.5, rect.top + rect.height * 0.36);
+                        const burstX = rect.left + rect.width * 0.5;
+                        const burstY = rect.top + rect.height * 0.36;
+                        BalloonsSkyEngine.spawnPopBurst(burstX, burstY);
                         StoryStateStore.data.balloonsPopped[idx] = true;
+                        lastPoppedBalloonIdx = idx;
 
                         const wishes = StoryStateStore.data.balloonWishes || DEFAULT_STORY_STATE.balloonWishes;
                         const poppedCount = StoryStateStore.data.balloonsPopped.filter(Boolean).length;
+                        const wishText = wishes[idx] || "A sweet 2027 wish released into the sky ✦";
+
+                        spawnFloatingSkyWish(wishText, idx, burstX, burstY);
 
                         if (cloudySpeechEl)
                         {
-                            cloudySpeechEl.textContent = wishes[idx] || "A sweet 2027 wish released into the sky ✦";
+                            cloudySpeechEl.textContent = poppedCount >= 5
+                                ? "All 5 wishes are drifting through the 2027 sky! Dreamland Heart filled ♥"
+                                : "Make a wish! " + (5 - poppedCount) + " pastel balloon" + (5 - poppedCount === 1 ? "" : "s") + " still floating ✦";
                         }
 
                         if (poppedCount >= 5)
@@ -8481,6 +9275,12 @@
                     releaseBtn.addEventListener("click", function ()
                     {
                         StoryStateStore.data.balloonsPopped = [false, false, false, false, false];
+                        lastPoppedBalloonIdx = -1;
+                        const wishesBoardEl = document.getElementById("balloonsWishesBoard");
+                        if (wishesBoardEl)
+                        {
+                            wishesBoardEl.innerHTML = "";
+                        }
                         StoryStateStore.save();
                         syncBalloonsUI();
                         StoryAudio.playChime();

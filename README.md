@@ -1,16 +1,15 @@
-# The Unwritten 2027 (V2 — Phases 0–7)
+# The Unwritten 2027 — Interactive Storybook Web App
 
-Interactive pastel storybook web experience built with pure HTML5, CSS3, Canvas 2D, and Web Audio API.
+## What's Inside
+- `index.html` — Editable web app referencing the local `assets/` folder (ideal for editing or deploying to Vercel, Netlify, or GitHub Pages).
+- `the_unwritten_2027_standalone.html` — Single-file self-contained version with all artwork embedded as Base64 data URIs (double-click to open anywhere with zero external asset dependencies).
+- `assets/` — High-resolution watercolor backgrounds, alpha-cutout character sprites, and polaroid keepsake photos used across all scenes.
 
-## Included Files
-- `index.html` + `assets/` — Clean modular project structure with relative asset paths (ideal for editing or deploying to Vercel, Netlify, or GitHub Pages).
-- `the_unwritten_2027_standalone.html` — Single self-contained HTML file with all artwork embedded (double-click to open directly in any browser without needing the `assets/` folder).
-
-## Included Chapters
-1. **Storybook Cover** — Hardcover shimmer book with living animated white bunny rig and music-box toggle.
-2. **The Welcome Meadow** — Central hub with 4-heart progress HUD, 3 interactive portals, butterflies/petals canvas, and speech-bubble bunny.
-3. **Love Letter Cottage** — Exterior pink cottage, bear mascot, 3 floating envelopes, and cream parchment letter modal with P.S. box.
-4. **Enchanted Forest** — 6 hidden hearts with rising chimes, sparkle bursts, and the Gift Coupon confetti modal.
-5. **Dreamland (Wishing Sky)** — 5 floating pastel balloons on curved strings with pop bursts and Cloudy mascot.
-6. **Memory Garden** — Tilted washi-taped polaroids, full-screen lightbox (`←` / `→` / `Esc`), and custom photo upload.
-7. **A New Beginning (`HELLO, 2027!`)** — Twilight fairytale castle sky with interactive tap-to-launch pastel fireworks and drifting clouds.
+## Included Chapters (Phases 0–7)
+1. **Storybook Cover** — Interactive pink hardcover book, living animated bunny rig, and celesta music-box audio.
+2. **The Welcome Meadow** — Interactive hub with 3 glowing chapter portals, 4-heart keepsake HUD, and fluttering butterflies.
+3. **Love Letter Cottage** — Exterior pink brick cottage, high-detail brown bear mascot, and 3 hovering envelopes opening parchment letters.
+4. **Enchanted Forest** — 6 hidden glowing hearts with rising chimes and the Gift Coupon modal reveal.
+5. **Dreamland (Wishing Sky)** — 5 floating pastel wishing balloons on curved strings with Cloudy cheering below.
+6. **Memory Garden** — 3 tilted polaroids with lightbox navigation and custom photo upload.
+7. **A New Beginning (`HELLO, 2027!`)** — Twilight fairytale castle sky with interactive pastel fireworks and drifting clouds.
